@@ -1,0 +1,8 @@
+{
+  "name": "PetCare Guru",
+  "description": "Uma plataforma completa para tutores de pets com prontuário digital, rastreamento de saúde e assistente IA especializado.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
